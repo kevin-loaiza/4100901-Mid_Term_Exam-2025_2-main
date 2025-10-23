@@ -90,7 +90,7 @@ void room_control_on_uart_receive(char received_char)
             uart_send_string("PWM: 50%\r\n");
             break;
 
-        case 's':
+        case 's'://PUNTO 2 PARCIAL: Implemente el comando 's' para que por UART se imprima el estado actual
         case 'S':
             uart_send_string("Estado actual:\r\n");
             uart_send_string("Lámpara: ");
@@ -104,7 +104,7 @@ void room_control_on_uart_receive(char received_char)
             }
             break;
 
-        case 'g':
+        case 'g': //PUNTO 5 PARCIAL: Implemente el comando 'g' para que la lámpara aumente gradualmente de 0% a 100% en pasos de 10% cada 500ms
         case 'G':
             g_led_increment=systick_get_ms();
             uart_send_string("Aumentando gradualmente el brillo de la lámpara\r\n");
@@ -116,7 +116,7 @@ void room_control_on_uart_receive(char received_char)
             }
             break;
 
-            case '?':
+            case '?': //PUNTO 3 PARCIAL: Implemente el comando '?' para mostrar un menú de ayuda
             uart_send_string("Comandos disponibles:\r\n");
             uart_send_string("'h'-'H': Ajustar brillo lámpara (100%)\r\n");
             uart_send_string("'1'-'5': Ajustar brillo lámpara (10%, 20%, 30%, 40%, 50%)\r\n");

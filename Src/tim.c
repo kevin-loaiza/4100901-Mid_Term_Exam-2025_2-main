@@ -5,7 +5,7 @@
 void tim3_ch1_pwm_init(uint32_t pwm_freq_hz)
 {
     // 1. Configurar PA6 como Alternate Function (AF2) para TIM3_CH1
-    gpio_setup_pin(GPIOB, 4, GPIO_MODE_AF, 2);//PUNTO 7 PARCIAL: Cambie la configuración del PWM de PA6 (TIM3_CH1) a PB4 (que también soporta TIM3_CH1) como nuevo pin de salida PWM.
+    gpio_setup_pin(GPIOB, 4, GPIO_MODE_AF, 2); //PUNTO 7 PARCIAL: Cambie la configuración del PWM de PA6 (TIM3_CH1) a PB4 (que también soporta TIM3_CH1) como nuevo pin de salida PWM.
 
     // 2. Habilitar el reloj para TIM3
     rcc_tim3_clock_enable();
